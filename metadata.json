@@ -1,0 +1,6 @@
+{
+  "name": "Nike 商品运营参谋",
+  "description": "面向Nike电商运营团队的智能选品与排期决策工具，帮助运营人员在换季、营销节点快速锁定主推款并科学规划上新节奏。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
